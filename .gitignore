@@ -69,3 +69,6 @@ app.*.map.json
 
 # Project scratch file
 /temp_analysis.txt
+
+# Project documentation
+/docs/
